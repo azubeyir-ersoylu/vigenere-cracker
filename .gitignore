@@ -1,0 +1,17 @@
+# Derleme çıktıları
+*.exe
+*.o
+*.obj
+build/
+bin/
+obj/
+
+# Programın ürettiği örnek çıktılar
+examples/cracked.txt
+
+# Editör / işletim sistemi dosyaları
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

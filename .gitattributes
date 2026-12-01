@@ -1,0 +1,2 @@
+# Metin dosyalarını depoda LF satır sonuyla sakla
+* text=auto eol=lf
